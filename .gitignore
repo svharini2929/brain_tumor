@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+env/
+.env
+
+# Large dataset directory
+data/
+
+# Model checkpoints and weights
+output/
+*.pth
+
+# Pycache and python compiled files
+__pycache__/
+*.pyc
+
+# Local prediction/upload directories
+static/uploads/*
+static/predictions/*
+output_prediction.png
+test_prediction.png
+test_clean_scan.png
+
+# Logs and system files
+*.log
+.system_generated/
+.gemini/
+.idea/
+.vscode/
