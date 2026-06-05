@@ -25,4 +25,5 @@ An interactive clinical web application that allows uploading 2D brain MRI scans
 5. **Anchor Grid Calibration**: Expanded anchor aspect ratios (`[[0.25, 0.5, 1.0, 2.0, 4.0]]`) and FPN scale sizes (`[[16, 32], [32, 64], [64, 128], [128, 256], [256, 512]]`) to capture elongated crescent-shaped tumor geometries.
 6. **High Recall**: Balanced score thresholds (`0.60`) and expanded RPN proposal limits (`POST_NMS_TOPK_TEST = 2000`) to capture small satellite nodules.
 
+
 ---
